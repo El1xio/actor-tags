@@ -1,0 +1,10 @@
+{
+  "ACTORTAGS.Edit": "Tags",
+  "ACTORTAGS.Filter": "Filtrer par tag",
+  "ACTORTAGS.Placeholder": "Nouveau tag, puis Entrée",
+  "ACTORTAGS.Remove": "Retirer le tag {tag}",
+  "ACTORTAGS.Existing": "Tags existants",
+  "ACTORTAGS.None": "Aucun tag pour l'instant. Cliquez sur l'icône d'un acteur pour en ajouter.",
+  "ACTORTAGS.Settings.Players.Name": "Tags accessibles aux joueurs",
+  "ACTORTAGS.Settings.Players.Hint": "Si activé, les joueurs voient et cherchent les tags des acteurs visibles pour eux, et modifient ceux de leurs propres acteurs. Sinon, l'interface des tags est réservée au MJ."
+}

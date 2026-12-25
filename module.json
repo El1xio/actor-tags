@@ -1,0 +1,36 @@
+{
+  "id": "actor-tags",
+  "title": "Actor Tags – Tags d'acteurs",
+  "description": "Ajoute un petit bouton de tags à chaque acteur (barre latérale et fiche) et rend ces tags cherchables dans la recherche d'acteurs.",
+  "version": "1.1.0",
+  "authors": [
+    {
+      "name": "El1xio"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14.359"
+  },
+  "url": "https://github.com/El1xio/actor-tags",
+  "manifest": "https://github.com/El1xio/actor-tags/releases/latest/download/module.json",
+  "download": "https://github.com/El1xio/actor-tags/releases/download/v1.1.0/actor-tags.zip",
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "styles": [
+    "styles/actor-tags.css"
+  ],
+  "languages": [
+    {
+      "lang": "fr",
+      "name": "Français",
+      "path": "lang/fr.json"
+    },
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ]
+}

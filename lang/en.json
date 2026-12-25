@@ -1,0 +1,10 @@
+{
+  "ACTORTAGS.Edit": "Tags",
+  "ACTORTAGS.Filter": "Filter by tag",
+  "ACTORTAGS.Placeholder": "New tag, then Enter",
+  "ACTORTAGS.Remove": "Remove tag {tag}",
+  "ACTORTAGS.Existing": "Existing tags",
+  "ACTORTAGS.None": "No tags yet. Click an actor's icon to add one.",
+  "ACTORTAGS.Settings.Players.Name": "Players can use tags",
+  "ACTORTAGS.Settings.Players.Hint": "If enabled, players see and search the tags of actors visible to them, and edit those of actors they own. Otherwise the tag interface is GM only."
+}
